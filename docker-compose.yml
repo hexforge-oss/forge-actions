@@ -1,0 +1,25 @@
+version: "3.9"
+services:
+  action-node:
+    build: ./action-node
+    restart: unless-stopped
+    depends_on:
+      - db
+  action-py:
+    build: ./action-py
+    restart: unless-stopped
+    depends_on:
+      - db
+  infra:
+    build: ./infra
+    restart: unless-stopped
+    depends_on:
+      - db
+  db:
+    image: postgres:15
+    environment:
+      POSTGRES_PASSWORD: dev
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+volumes:
+  pgdata:
