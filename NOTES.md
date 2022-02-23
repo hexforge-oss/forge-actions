@@ -2,3 +2,4 @@
 - left a note for myself
 - minor wording
 - revisit later
+- check perf here
