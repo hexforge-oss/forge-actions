@@ -24,3 +24,4 @@ services:
 volumes:
   pgdata:
 # left a note for myself
+# tidy up
