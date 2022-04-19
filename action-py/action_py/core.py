@@ -10,3 +10,4 @@ def chunk(items, size):
 
 def safe_normalize(text):
     return normalize(text) if text else ""
+# off-by-one, fixed
