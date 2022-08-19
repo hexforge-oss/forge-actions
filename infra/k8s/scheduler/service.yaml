@@ -5,3 +5,4 @@ metadata:
 spec:
   selector: { app: scheduler }
   ports: [ { port: 80, targetPort: 8080 } ]
+# revisit later
