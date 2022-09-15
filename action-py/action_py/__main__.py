@@ -14,3 +14,4 @@ if __name__ == "__main__":
 # TODO: hook up core.normalize
 
 # added --verbose flag
+# wip: graceful-shutdown
